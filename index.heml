@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tatvanam Villas | Luxury Residences in Socorro, North Goa</title>
+  <meta name="description" content="Tatvanam Villas — Exclusive luxury villas in Socorro, North Goa. Explore architecture, curated interiors, and multi-level floor plans." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand">TATVANAM <span>VILLAS</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#about">Overview</a>
+        <a href="#exterior">Exterior</a>
+        <a href="#interior">Interior</a>
+        <a href="#floor-plans">Floor Plans</a>
+        <a href="#contact" class="nav-cta">Enquire Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" style="background-image: linear-gradient(rgba(15, 20, 18, 0.55), rgba(15, 20, 18, 0.72)), url('out1.jpeg');">
+    <div class="hero-content">
+      <p class="eyebrow">SOCORRO • NORTH GOA</p>
+      <h1>Quiet Luxury, Rooted in Nature</h1>
+      <p class="hero-sub">Two bespoke private villas crafted with timeless architecture, lush tropical views, and expansive three-level living.</p>
+      <div class="hero-actions">
+        <a href="#floor-plans" class="btn btn-primary">Explore Floor Plans</a>
+        <a href="#exterior" class="btn btn-outline">View Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overview / Highlights -->
+  <section id="about" class="section overview">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">THE RESIDENCES</p>
+        <h2>Designed for Tropical Serenity</h2>
+        <p class="section-desc">Nestled in the serene hills of Socorro, North Goa, Tatvanam Villas blends contemporary minimalism with warm natural materials—minutes from Panjim, Porvorim, and North Goa's finest beaches.</p>
+      </div>
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <span class="highlight-num">01</span>
+          <h3>Prime Socorro Location</h3>
+          <p>Peaceful green surroundings with effortless connectivity to Porvorim, Panjim, and coastal hotspots.</p>
+        </div>
+        <div class="highlight-card">
+          <span class="highlight-num">02</span>
+          <h3>Three-Level Architecture</h3>
+          <p>Thoughtfully zoned Ground, First, and Second floor layouts maximizing natural light and cross-ventilation.</p>
+        </div>
+        <div class="highlight-card">
+          <span class="highlight-num">03</span>
+          <h3>Curated Interiors</h3>
+          <p>Bespoke textures, warm earthy palettes, and indoor-outdoor living spaces built for effortless luxury.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Exterior Gallery -->
+  <section id="exterior" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">ARCHITECTURE</p>
+        <h2>Exterior Perspectives</h2>
+        <p class="section-desc">Click any photograph to view in full screen.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item featured" data-caption="Tatvanam Villas — Main Elevation">
+          <img src="out1.jpeg" alt="Tatvanam Villas Exterior 1" loading="lazy" />
+        </figure>
+        <figure class="gallery-item" data-caption="Tatvanam Villas — Architectural Facade">
+          <img src="out2.jpeg" alt="Tatvanam Villas Exterior 2" loading="lazy" />
+        </figure>
+        <figure class="gallery-item" data-caption="Tatvanam Villas — Outdoor & Pool Deck">
+          <img src="out3.jpeg" alt="Tatvanam Villas Exterior 3" loading="lazy" />
+        </figure>
+        <figure class="gallery-item" data-caption="Tatvanam Villas — Landscape Integration">
+          <img src="out4.jpeg" alt="Tatvanam Villas Exterior 4" loading="lazy" />
+        </figure>
+        <figure class="gallery-item" data-caption="Tatvanam Villas — Evening Ambience">
+          <img src="out5.jpeg" alt="Tatvanam Villas Exterior 5" loading="lazy" />
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interior Gallery -->
+  <section id="interior" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">INTERIORS & DESIGN</p>
+        <h2>Inside Tatvanam</h2>
+        <p class="section-desc">Refined finishes, natural stone, and warm wood tones crafted for tranquil Goan living.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item featured" data-caption="Living & Lounge Space">
+          <img src="int1.jpeg" alt="Tatvanam Villas Interior 1" loading="lazy" />
+        </figure>
+        <figure class="gallery-item" data-caption="Dining & Open-Plan Flow">
+          <img src="int2.jpeg" alt="Tatvanam Villas Interior 2" loading="lazy" />
+        </figure>
+        <figure class="gallery-item" data-caption="Master Suite">
+          <img src="int3.jpeg" alt="Tatvanam Villas Interior 3" loading="lazy" />
+        </figure>
+        <figure class="gallery-item" data-caption="Private Bedroom Retreat">
+          <img src="int4.jpeg" alt="Tatvanam Villas Interior 4" loading="lazy" />
+        </figure>
+        <figure class="gallery-item" data-caption="Bespoke Material Details">
+          <img src="int5.jpeg" alt="Tatvanam Villas Interior 5" loading="lazy" />
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floor Plans & Mood Boards -->
+  <section id="floor-plans" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">LAYOUTS & CONCEPT</p>
+        <h2>Floor Plans & Mood Boards</h2>
+        <p class="section-desc">Select a level or design board below to inspect dimensions and spatial flow.</p>
+      </div>
+
+      <div class="plan-tabs" role="tablist">
+        <button class="tab-btn active" data-target="plan-ground">Ground Floor</button>
+        <button class="tab-btn" data-target="plan-first">First Floor</button>
+        <button class="tab-btn" data-target="plan-second">Second Floor</button>
+        <button class="tab-btn" data-target="plan-mood1">Mood Board I</button>
+        <button class="tab-btn" data-target="plan-mood2">Mood Board II</button>
+      </div>
+
+      <div class="plan-viewer">
+        <div class="plan-panel active" id="plan-ground">
+          <img src="ground%20floor.png" alt="Ground Floor Plan" class="zoomable-plan" data-caption="Ground Floor Plan" />
+          <p class="plan-caption">Ground Floor Plan — Click image to enlarge</p>
+        </div>
+        <div class="plan-panel" id="plan-first">
+          <img src="first%20floor.png" alt="First Floor Plan" class="zoomable-plan" data-caption="First Floor Plan" />
+          <p class="plan-caption">First Floor Plan — Click image to enlarge</p>
+        </div>
+        <div class="plan-panel" id="plan-second">
+          <img src="second%20floor.png" alt="Second Floor Plan" class="zoomable-plan" data-caption="Second Floor Plan" />
+          <p class="plan-caption">Second Floor Plan — Click image to enlarge</p>
+        </div>
+        <div class="plan-panel" id="plan-mood1">
+          <img src="mood%20board%20soccoro_page-0003.jpg" alt="Socorro Design Mood Board 1" class="zoomable-plan" data-caption="Material & Concept Mood Board I" />
+          <p class="plan-caption">Material & Concept Mood Board I — Click image to enlarge</p>
+        </div>
+        <div class="plan-panel" id="plan-mood2">
+          <img src="mood%20board%20soccoro_page-0009.jpg" alt="Socorro Design Mood Board 2" class="zoomable-plan" data-caption="Material & Concept Mood Board II" />
+          <p class="plan-caption">Material & Concept Mood Board II — Click image to enlarge</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Enquiry Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="section-tag">PRIVATE VIEWINGS</p>
+        <h2>Request Brochure & Pricing</h2>
+        <p>Connect directly with our team for private site visits in Socorro, detailed specifications, and availability.</p>
+        <ul class="contact-details">
+          <li><strong>Location:</strong> Socorro, Bardez, North Goa</li>
+          <li><strong>Email:</strong> shpiyush1313@gmail.com</li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="enquiry-form">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your Name" required />
+        </div>
+        
